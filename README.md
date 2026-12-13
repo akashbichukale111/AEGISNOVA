@@ -1,6 +1,6 @@
-# AEGISNOVA × AI Access Commons — A New Standard for Safe & Accessible AI
-### Affordable Pay-Per-Use AI Marketplace + Autonomous Software Engineering with Verifiable Trust
-**Built for the Nebius × NVIDIA Global AI Hackathon**
+# AI Access Commons × AEGISNOVA — Responsible, Affordable & Governed AI
+### Pay-Per-Use Micro-Budget AI Marketplace + Verifiable Autonomous Software Engineering
+**Open-Source Responsible AI Platform • Zero Account Sharing • UNWIND Governed**
 
 [![Smoke & Contract Tests](https://img.shields.io/badge/Smoke%20Tests-129%2F129%20Passing-brightgreen?style=for-the-badge&logo=githubactions)](https://github.com/akashbichukale111/AEGISNOVA)
 [![AI Access Commons](https://img.shields.io/badge/AI%20Access%20Commons-%E2%82%B920%2Fhr%20%7C%20%E2%82%B930%2Fday%20Micro--Budget-10B981?style=for-the-badge&logo=fastapi)](https://github.com/akashbichukale111/AEGISNOVA)
@@ -27,13 +27,20 @@
 ## 💡 Part 1: AI Access Commons — Democratizing Frontier AI (₹20/hr • ₹30/day)
 
 ### The Problem
-Millions of talented students and indie developers in developing regions cannot afford **₹2,000+/month** AI subscriptions for frontier LLMs and autonomous coding agents—forcing many toward unsafe, non-compliant workarounds.
+Millions of talented students, learners, and indie developers in developing regions cannot afford **₹2,000+/month** AI subscriptions for frontier LLMs and coding agents. On the other side, many developers, labs, and teams who pay for API plans or developer tool quotas leave large portions of their monthly API credits **unused and wasted**.
 
-### The Solution: Authorized Pooled API Marketplace
-**AI Access Commons** (`/commons`) enables pay-per-use micro-budget access governed by AEGISNOVA:
-- **Micro-Budget Passes:** Students activate **₹20 (1-Hour Sprint / 120k tokens)**, **₹30 (24-Hour Dev Pass / 250k tokens)**, or **₹99 (7-Day Builder Pass / 1M tokens)** with instant token quota enforcement.
-- **Authorized Pooled Capacity & Revenue Share:** Labs, startups, and contributors pool unused official API credits (NVIDIA NIM, Nebius, Anthropic, OpenAI, Tavily) via KMS/Vault references and earn an **82% transparent revenue share** per metered token (`10%` Commons Infra, `8%` UNWIND Governance Pool).
-- **STRICT COMPLIANCE RULE (Zero Account Sharing):** AI Access Commons **never** supports account or password sharing. Every request runs exclusively through **provider-authorized API keys, metered proxies, and isolated ephemeral user sessions** guarded by `CompliancePolicyGuard`.
+### The Win-Win Solution: Authorized Pooled API Marketplace
+**AI Access Commons** (`/commons`) creates a **two-sided, strictly compliant marketplace** where **both sides win**:
+1. **For Students & Indie Developers (95%+ Cost Savings):**
+   - Instead of paying ₹2,000+/month, activate instant micro-budget passes only when you actually study, debug, or build:
+     - **₹20 — 1-Hour Sprint Pass** (`120,000` metered tokens)
+     - **₹30 — 24-Hour Hackathon / Dev Pass** (`250,000` metered tokens)
+     - **₹99 — 7-Day Builder Pass** (`1,000,000` metered tokens)
+2. **For API Capacity Contributors (Monetize Unused Credits Safely):**
+   - Contributors with unused **provider-authorized API capacity** (OpenAI/Codex API, Anthropic/Claude API, Gemini/Antigravity API, NVIDIA NIM, Nebius AI Studio, Tavily) can pool spare quota for **1-hour or 1-day metered windows** via KMS/Vault references—earning an **82% transparent revenue share** per token (`10%` Commons Infra, `8%` UNWIND Governance Pool).
+3. **STRICT COMPLIANCE RULE (Zero Account / Password Sharing):**
+   - AI Access Commons **never** supports sharing personal logins, passwords, or session cookies.
+   - Every request runs exclusively through **provider-authorized API keys, metered FastAPI proxies, rate-limited quotas, and isolated ephemeral user sessions**, actively enforced by `CompliancePolicyGuard` (`governance/policy/rules.py`).
 
 ---
 
