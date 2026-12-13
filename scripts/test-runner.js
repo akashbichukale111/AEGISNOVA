@@ -56,7 +56,10 @@ const requiredSchemas = [
   "RepoAuditReport",
   "NightShiftIncident",
   "RecurrentIncidentMemory",
-  "CopilotChatMessage"
+  "CopilotChatMessage",
+  "MicroBudgetPass",
+  "AuthorizedApiPool",
+  "CommonsUsageReceipt"
 ];
 
 requiredSchemas.forEach((schema) => {
@@ -69,6 +72,7 @@ requiredSchemas.forEach((schema) => {
 // 2. Verify Primary Routes Exist
 const routes = [
   "src/app/page.tsx",
+  "src/app/commons/page.tsx",
   "src/app/engineering/page.tsx",
   "src/app/nightshift/page.tsx",
   "src/app/security/page.tsx",
@@ -101,6 +105,7 @@ const coreModules = [
   "src/lib/autonomous-engineering/runner.ts",
   "src/app/api/copilot/chat/route.ts",
   "src/app/api/copilot/approve/route.ts",
+  "src/app/api/commons/route.ts",
   "src/lib/copilot/engine.ts",
   "src/components/copilot/AegisChatbot.tsx",
   "src/lib/observability/metrics.ts",
@@ -122,7 +127,13 @@ const communityContracts = [
   "scripts/copilot-cli.js",
   "CONTRIBUTING.md",
   "CODE_OF_CONDUCT.md",
-  "SECURITY.md"
+  "SECURITY.md",
+  "backend/app/main.py",
+  "backend/app/services/metered_proxy.py",
+  "governance/unwind/engine.py",
+  "governance/policy/rules.py",
+  "docker/docker-compose.yml",
+  "Makefile"
 ];
 
 communityContracts.forEach((doc) => {

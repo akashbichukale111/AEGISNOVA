@@ -19,6 +19,7 @@ import {
   Moon,
   Zap,
   GitPullRequest,
+  Coins,
 } from "lucide-react";
 import { Badge } from "../ui/Badge";
 
@@ -35,6 +36,13 @@ const NAV_ITEMS: NavItem[] = [
     label: "Overview",
     href: "/",
     icon: LayoutDashboard,
+  },
+  {
+    label: "AI Access Commons",
+    href: "/commons",
+    icon: Coins,
+    badge: "₹20/HR",
+    badgeVariant: "success",
   },
   {
     label: "Proof-Carrying PRs",

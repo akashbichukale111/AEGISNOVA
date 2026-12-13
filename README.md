@@ -1,8 +1,9 @@
-# AEGISNOVA — A New Standard for Safe AI
-### Autonomous AI Software Engineering with Verifiable Trust & Governed Operations
+# AEGISNOVA × AI Access Commons — A New Standard for Safe & Accessible AI
+### Affordable Pay-Per-Use AI Marketplace + Autonomous Software Engineering with Verifiable Trust
 **Built for the Nebius × NVIDIA Global AI Hackathon**
 
-[![Smoke & Contract Tests](https://img.shields.io/badge/Smoke%20Tests-116%2F116%20Passing-brightgreen?style=for-the-badge&logo=githubactions)](https://github.com/akashbichukale111/AEGISNOVA)
+[![Smoke & Contract Tests](https://img.shields.io/badge/Smoke%20Tests-129%2F129%20Passing-brightgreen?style=for-the-badge&logo=githubactions)](https://github.com/akashbichukale111/AEGISNOVA)
+[![AI Access Commons](https://img.shields.io/badge/AI%20Access%20Commons-%E2%82%B920%2Fhr%20%7C%20%E2%82%B930%2Fday%20Micro--Budget-10B981?style=for-the-badge&logo=fastapi)](https://github.com/akashbichukale111/AEGISNOVA)
 [![Platform Architecture](https://img.shields.io/badge/Architecture-12--Stage%20PCPR%20Multi--Agent-00D4FF?style=for-the-badge&logo=diagramsdotnet)](https://github.com/akashbichukale111/AEGISNOVA)
 [![Live Autonomous Proof](https://img.shields.io/badge/Live%20Proof-75%20Python%20Programs%20Delivered-00E599?style=for-the-badge&logo=python)](https://github.com/akashbichukale111/python-programs)
 [![NightShift 3 AM Patrol](https://img.shields.io/badge/NightShift%20SDE-Dual--Autonomy%20Patrol%20%26%20Triage-8B5CF6?style=for-the-badge&logo=probot)](https://github.com/akashbichukale111/AEGISNOVA)
@@ -19,11 +20,24 @@
 /_/  |_/_____/ \____//___/ /____/  \____/\____/ |___/_/  |_|
 ```
 
-> **Canonical Product Vision:** One product, one coherent navigation, one enterprise design system, and a verifiable execution fabric. AEGISNOVA replaces disjointed AI coding assistants with an autonomous software engineer that provides cryptographic proof of correctness, independent adversarial verification, and bounded governance authority before any code touches production.
+> **Unified Dual-Platform Vision:** Combining **AI Access Commons** (democratizing frontier AI for students & developers at **₹20–₹30 micro-budgets** via authorized pooled API capacity) with **AEGISNOVA** (an autonomous software engineer with 12-stage cryptographic proof of correctness, NightShift 3 AM self-healing, and UNWIND governance).
 
 ---
 
-## 🌟 Executive Overview & Hackathon Submission
+## 💡 Part 1: AI Access Commons — Democratizing Frontier AI (₹20/hr • ₹30/day)
+
+### The Problem
+Millions of talented students and indie developers in developing regions cannot afford **₹2,000+/month** AI subscriptions for frontier LLMs and autonomous coding agents—forcing many toward unsafe, non-compliant workarounds.
+
+### The Solution: Authorized Pooled API Marketplace
+**AI Access Commons** (`/commons`) enables pay-per-use micro-budget access governed by AEGISNOVA:
+- **Micro-Budget Passes:** Students activate **₹20 (1-Hour Sprint / 120k tokens)**, **₹30 (24-Hour Dev Pass / 250k tokens)**, or **₹99 (7-Day Builder Pass / 1M tokens)** with instant token quota enforcement.
+- **Authorized Pooled Capacity & Revenue Share:** Labs, startups, and contributors pool unused official API credits (NVIDIA NIM, Nebius, Anthropic, OpenAI, Tavily) via KMS/Vault references and earn an **82% transparent revenue share** per metered token (`10%` Commons Infra, `8%` UNWIND Governance Pool).
+- **STRICT COMPLIANCE RULE (Zero Account Sharing):** AI Access Commons **never** supports account or password sharing. Every request runs exclusively through **provider-authorized API keys, metered proxies, and isolated ephemeral user sessions** guarded by `CompliancePolicyGuard`.
+
+---
+
+## 🌟 Part 2: AEGISNOVA — Autonomous Software Engineering & Verifiable Trust
 
 AEGISNOVA is an end-to-end autonomous software engineering and governed operations platform. Unlike conventional coding assistants that propose unverified snippets or evaluate their own outputs, AEGISNOVA guarantees that every change is:
 1. **Discovered via Real AST & Manifest Intelligence (Mode A):** Full repository map, language composition, entry points, test runners, and dependency vulnerability hypotheses with exact file paths and line numbers.
@@ -34,6 +48,35 @@ AEGISNOVA is an end-to-end autonomous software engineering and governed operatio
 6. **Independently Verified (Adversarial Verifier):** Separate evaluator in a fresh context specifically designed to prevent LLM self-verification bias.
 7. **Authorized by UNWIND Governance Core:** Warrant ledger debits (`-150 bp`) and immutable decision lineage hashes.
 8. **Sealed into a Proof-Carrying Pull Request (PCPR):** SHA-256 evidence package containing all telemetry, test outputs, and security receipts.
+
+---
+
+## 📁 Monorepo Structure
+
+```text
+AEGISNOVA/
+├── src/                        # Unified Next.js 14 App Router Frontend & API Adapters
+│   ├── app/commons/            # AI Access Commons UI (₹20/₹30 Passes, API Pools, Ledger)
+│   ├── app/engineering/        # 12-Stage PCPR Autonomous Engineering Studio
+│   ├── app/nightshift/         # NightShift 3 AM Patrol & Dual-Autonomy Triage
+│   ├── app/governance/         # UNWIND Decaying Warrant Core
+│   └── contracts/              # Canonical TypeScript Schemas
+├── backend/                    # Python 3.11+ FastAPI Metered Proxy Backend
+│   ├── app/main.py             # FastAPI Entrypoint & CORS Boundary
+│   ├── app/models/commons.py   # SQLAlchemy Async ORM (Passes, Pools, Usage Ledger)
+│   ├── app/services/           # Metered Proxy & 82% Revenue-Share Engine
+│   └── Dockerfile              # Production-ready FastAPI Container
+├── governance/                 # Shared Python Governance & Security Module
+│   ├── unwind/engine.py        # Decaying Warrant Authority & Lineage Hashing
+│   ├── policy/rules.py         # Strict Compliance Guard (Blocks Credential Sharing)
+│   ├── audit/logger.py         # Secret-Redacting Structured Audit Logger
+│   └── sandbox/runner.py       # Bounded-Timeout Sandboxed Execution
+├── docker/                     # Local Multi-Service Orchestration
+│   ├── docker-compose.yml      # Postgres 16 + Redis 7 + FastAPI + Next.js Web
+│   └── Dockerfile.web          # Next.js Production Container
+├── Makefile                    # One-command dev, test, build, and docker-up
+└── .env.example                # Safe Environment Template (Zero Real Secrets)
+```
 
 ---
 

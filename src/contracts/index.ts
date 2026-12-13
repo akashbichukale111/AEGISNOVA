@@ -659,4 +659,51 @@ export interface CopilotChatMessage {
   };
 }
 
+/**
+ * =========================================================================
+ * AI ACCESS COMMONS CONTRACTS (Pay-Per-Use Micro-Budget Marketplace)
+ * =========================================================================
+ */
+
+export type MicroBudgetTier = "HOUR_PASS_20" | "DAY_PASS_30" | "WEEK_DEV_99";
+
+export interface MicroBudgetPass {
+  id: string;
+  userId: string;
+  tierName: MicroBudgetTier;
+  amountInr: number;
+  tokenQuota: number;
+  tokensUsed: number;
+  status: "ACTIVE" | "EXPIRED" | "DEPLETED";
+  isolatedSessionId: string;
+  unwindWarrantId: string;
+  expiresAt: string;
+  complianceNote: "ISOLATED_SESSION_API_PROXY_ONLY";
+}
+
+export interface AuthorizedApiPool {
+  id: string;
+  contributorId: string;
+  providerName: "NVIDIA_NIM" | "NEBIUS" | "OPENAI_API" | "ANTHROPIC_API" | "TAVILY_API";
+  modelId: string;
+  vaultKeyReference: string;
+  availableCreditsInr: number;
+  earnedRevenueInr: number;
+  rateLimitRpm: number;
+  complianceVerified: boolean;
+}
+
+export interface CommonsUsageReceipt {
+  ledgerId: string;
+  passId: string;
+  isolatedSessionId: string;
+  modelId: string;
+  promptTokens: number;
+  completionTokens: number;
+  costInr: number;
+  contributorShareInr: number;
+  governanceDecisionHash: string;
+  timestamp: string;
+}
+
 
