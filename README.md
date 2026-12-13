@@ -2,6 +2,8 @@
 ### Pay-Per-Use Micro-Budget AI Marketplace + Verifiable Autonomous Software Engineering
 **Open-Source Responsible AI Platform • Zero Account Sharing • UNWIND Governed**
 
+> **AI Access Commons** is an open-source, pay-as-you-go Responsible AI gateway built on the **AEGISNOVA / UNWIND Governance** architecture — enabling anyone to access AI by the hour, day, or usage limit without unaffordable monthly subscriptions.
+
 [![Smoke & Contract Tests](https://img.shields.io/badge/Smoke%20Tests-129%2F129%20Passing-brightgreen?style=for-the-badge&logo=githubactions)](https://github.com/akashbichukale111/AEGISNOVA)
 [![AI Access Commons](https://img.shields.io/badge/AI%20Access%20Commons-%E2%82%B920%2Fhr%20%7C%20%E2%82%B930%2Fday%20Micro--Budget-10B981?style=for-the-badge&logo=fastapi)](https://github.com/akashbichukale111/AEGISNOVA)
 [![Platform Architecture](https://img.shields.io/badge/Architecture-12--Stage%20PCPR%20Multi--Agent-00D4FF?style=for-the-badge&logo=diagramsdotnet)](https://github.com/akashbichukale111/AEGISNOVA)
