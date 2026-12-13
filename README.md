@@ -24,23 +24,58 @@
 
 ---
 
-## 💡 Part 1: AI Access Commons — Democratizing Frontier AI (₹20/hr • ₹30/day)
+## 💡 Part 1: AI Access Commons — Turning Idle AI Capacity into ₹20/hr Global Access
 
-### The Problem
-Millions of talented students, learners, and indie developers in developing regions cannot afford **₹2,000+/month** AI subscriptions for frontier LLMs and coding agents. On the other side, many developers, labs, and teams who pay for API plans or developer tool quotas leave large portions of their monthly API credits **unused and wasted**.
+> **The Core Insight:** Millions of students and indie developers in emerging markets cannot afford **₹2,000+/month (\$20–\$25/mo)** AI subscriptions. Meanwhile, paid developers, startups, and research labs routinely leave **30%–60% of their monthly API credits & paid capacity sitting idle** on weekends, holidays, and between sprints. **AI Access Commons** connects both sides safely—turning wasted idle capacity into affordable micro-budget access.
 
-### The Win-Win Solution: Authorized Pooled API Marketplace
-**AI Access Commons** (`/commons`) creates a **two-sided, strictly compliant marketplace** where **both sides win**:
-1. **For Students & Indie Developers (95%+ Cost Savings):**
-   - Instead of paying ₹2,000+/month, activate instant micro-budget passes only when you actually study, debug, or build:
-     - **₹20 — 1-Hour Sprint Pass** (`120,000` metered tokens)
-     - **₹30 — 24-Hour Hackathon / Dev Pass** (`250,000` metered tokens)
-     - **₹99 — 7-Day Builder Pass** (`1,000,000` metered tokens)
-2. **For API Capacity Contributors (Monetize Unused Credits Safely):**
-   - Contributors with unused **provider-authorized API capacity** (OpenAI/Codex API, Anthropic/Claude API, Gemini/Antigravity API, NVIDIA NIM, Nebius AI Studio, Tavily) can pool spare quota for **1-hour or 1-day metered windows** via KMS/Vault references—earning an **82% transparent revenue share** per token (`10%` Commons Infra, `8%` UNWIND Governance Pool).
-3. **STRICT COMPLIANCE RULE (Zero Account / Password Sharing):**
-   - AI Access Commons **never** supports sharing personal logins, passwords, or session cookies.
-   - Every request runs exclusively through **provider-authorized API keys, metered FastAPI proxies, rate-limited quotas, and isolated ephemeral user sessions**, actively enforced by `CompliancePolicyGuard` (`governance/policy/rules.py`).
+### 🔄 How the Two-Sided Win-Win Loop Works
+
+```text
++---------------------------------------------------------------------------------------------------+
+|                             AI ACCESS COMMONS — AUTHORIZED POOLED MARKETPLACE                     |
++---------------------------------------------------------------------------------------------------+
+|                                                                                                   |
+|  [ PAID DEVELOPER / LAB ]                                       [ STUDENT / INDIE DEVELOPER ]     |
+|  • Has unused API credits / idle days                           • Cannot afford ₹2,000+/month     |
+|  • Pools official API key via Vault/KMS                         • Needs 1-hr or 1-day sprint      |
+|  • Zero password or login sharing                               • Pays just ₹20/hr or ₹30/day     |
+|            |                                                                  ^                   |
+|            v                                                                  |                   |
+|  +---------------------------------------------------------------------------------------------+  |
+|  |  AEGISNOVA METERED PROXY + UNWIND GOVERNANCE CORE                                           |  |
+|  |  • Isolated Ephemeral Sessions  • Per-Token Metering  • Rate Limits  • Zero Credential Leak |  |
+|  +---------------------------------------------------------------------------------------------+  |
+|            |                                                                  |                   |
+|            +-------> 82% Revenue Share Back to Contributor <------------------+                   |
+|            +-------> 10% Platform Operations  |  8% UNWIND Safety Reserve                         |
++---------------------------------------------------------------------------------------------------+
+```
+
+### 🌍 Global 5-Country Micro-Budget Pricing (vs. Standard Monthly Plans)
+
+| Country | Typical Monthly AI Plan | AI Access Commons (1-Hour Sprint) | AI Access Commons (24-Hour Dev Pass) | Student Cost Savings |
+| :--- | :--- | :--- | :--- | :--- |
+| 🇮🇳 **India** | ₹2,000 / month | **₹20** (`120k tokens`) | **₹30** (`250k tokens`) | **98.5% cheaper per session** |
+| 🇺🇸 **United States** | \$20.00 / month | **\$0.50** (`120k tokens`) | **\$0.99** (`250k tokens`) | **Pay only when building** |
+| 🇬🇧 **United Kingdom** | £16.00 / month | **£0.40** (`120k tokens`) | **£0.75** (`250k tokens`) | **Zero idle subscription waste** |
+| 🇧🇷 **Brazil** | R\$110.00 / month | **R\$2.50** (`120k tokens`) | **R\$4.00** (`250k tokens`) | **Instant micro-access** |
+| 🇳🇬 **Nigeria** | ₦32,000 / month | **₦400** (`120k tokens`) | **₦700** (`250k tokens`) | **Accessible to university devs** |
+
+### 💰 Transparent Unit Economics & Platform Revenue Potential
+
+Every rupee or dollar spent on **AI Access Commons** is split transparently by smart metering in `backend/app/services/metered_proxy.py`:
+* **82% → API Capacity Contributor:** Paid developers & labs recover real value from idle days/unused credits (OpenAI/Codex API, Anthropic/Claude API, Gemini/Antigravity API, NVIDIA NIM, Nebius).
+* **10% → AI Access Commons Platform:** Covers FastAPI metered proxy infrastructure, Redis quota caching, and multi-region routing.
+* **8% → UNWIND Governance & Safety Pool:** Funds automated policy enforcement, sandboxed verification, and abuse prevention.
+
+| Adoption Scale (Across 5 Countries) | Daily Micro-Passes (`Avg ₹25 / \$0.50`) | Daily Gross Volume | Contributor Payout (`82%`) | Platform + Governance (`18%`) | Annualized Platform Revenue |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Early Campus Pilot** | 1,000 passes/day | ₹25,000 (\$300) | ₹20,500 (\$246) | ₹4,500 (\$54) | **₹16.4 Lakhs / yr (\$19.7k)** |
+| **Multi-University Growth** | 10,000 passes/day | ₹2,50,000 (\$3,000) | ₹2,05,000 (\$2,460) | ₹45,000 (\$540) | **₹1.64 Crore / yr (\$197k)** |
+| **Global Emerging-Market Scale** | 100,000 passes/day | ₹25,00,000 (\$30,000) | ₹20,50,000 (\$24,600) | ₹4,50,000 (\$5,400) | **₹16.4 Crore / yr (\$1.97M)** |
+
+### 🔒 STRICT COMPLIANCE RULE (Zero Account / Password Sharing)
+AI Access Commons **never** supports sharing personal logins, passwords, or browser cookies. Every request executes exclusively through **provider-authorized API keys (stored via KMS/Vault references), metered FastAPI proxies, rate-limited quotas, and isolated ephemeral user sessions**, enforced by `CompliancePolicyGuard` (`governance/policy/rules.py`).
 
 ---
 
